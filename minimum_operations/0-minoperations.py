@@ -1,6 +1,7 @@
 #!/usr/bin/python3
 """
-This is a 0-minoperations module to calculate minimum operations needed to get n H characters
+This is a 0-minoperations module to calculate minimum
+operations needed to get n H characters
 """
 
 
